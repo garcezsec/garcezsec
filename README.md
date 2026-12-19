@@ -27,16 +27,6 @@ Desenvolvedor apaixonado por tecnologia, criando sites, sistemas e soluções di
 <img src="https://img.shields.io/badge/WhatsApp-6b7280?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp" />
 </a>
 
-## GitHub Stats
-
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=Gustavo-Garcez&show_icons=true&hide_border=true&title_color=e5e7eb&icon_color=9ca3af&text_color=d1d5db&bg_color=0d1117" alt="GitHub Stats" />
-
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Gustavo-Garcez&layout=compact&hide_border=true&title_color=e5e7eb&text_color=d1d5db&bg_color=0d1117" alt="Linguagens" />
-
-</div>
-
 <div align="center">
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:9ca3af,100:1f2937&height=40&section=footer" width="100%" alt="Footer" />
 </div>
