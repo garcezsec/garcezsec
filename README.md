@@ -1,18 +1,42 @@
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0e7490,100:06b6d4&height=110&section=header&text=Gustavo%20Garcez&fontSize=36&fontColor=ffffff&fontAlign=8&fontAlignY=50&desc=Frontend%20•%20Python%20•%20JavaScript%20•%20Cyber%20Security&descSize=15&descAlign=8&descAlignY=72" alt="Banner" />
+<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:1f2937,100:9ca3af&height=140&section=header&text=Gustavo%20Garcez&fontSize=38&fontColor=ffffff&fontAlign=50&fontAlignY=42&desc=Frontend%20•%20Python%20•%20JavaScript%20•%20C%2B%2B&descSize=15&descColor=ffffff&descAlign=50&descAlignY=65" width="100%" alt="Gustavo Garcez" />
+</div>
 
-Crio sites e sistemas com foco em quatro áreas:
+## Sobre mim
 
-- **Frontend:** interfaces rápidas, responsivas e bem acabadas
-- **Python:** automação, scripts e análise de dados
-- **JavaScript (backend):** APIs e servidores com Node.js
-- **Cyber Security:** segurança de aplicações e testes de vulnerabilidades
+Desenvolvedor apaixonado por tecnologia, criando sites, sistemas e soluções digitais.
 
-<img src="https://skillicons.dev/icons?i=html,css,js,nodejs,python,linux,git&theme=light" alt="Skills" />
+- **Frontend:** interfaces modernas, responsivas e intuitivas.
+- **Python:** automação, scripts e análise de dados.
+- **JavaScript:** desenvolvimento web, APIs e Node.js.
+- **C++:** programação e desenvolvimento de aplicações.
 
-[![Email](https://img.shields.io/badge/Email-06b6d4?style=flat-square&logo=gmail&logoColor=white)](mailto:gustavogarcez.dev@gmail.com)
-[![WhatsApp](https://img.shields.io/badge/WhatsApp-0e7490?style=flat-square&logo=whatsapp&logoColor=white)](https://wa.me/5562993414677)
+## Tecnologias
 
-<img height="150" src="https://github-readme-stats.vercel.app/api?username=SEU-USUARIO&show_icons=true&hide_border=true&title_color=0e7490&icon_color=06b6d4&text_color=374151&bg_color=ffffff" alt="Stats" />
-<img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SEU-USUARIO&layout=compact&hide_border=true&title_color=0e7490&text_color=374151&bg_color=ffffff" alt="Linguagens" />
+<div align="left">
+<img src="https://skillicons.dev/icons?i=html,css,js,nodejs,python,cpp,git&theme=light" alt="Tecnologias" />
+</div>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:06b6d4,100:0e7490&height=40&section=footer" alt="Footer" />
+## Contato
+
+<a href="mailto:gustavogarcez.dev@gmail.com">
+<img src="https://img.shields.io/badge/Email-374151?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+</a>
+
+<a href="https://wa.me/5562993414677">
+<img src="https://img.shields.io/badge/WhatsApp-6b7280?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp" />
+</a>
+
+## GitHub Stats
+
+<div align="center">
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=Gustavo-Garcez&show_icons=true&hide_border=true&title_color=e5e7eb&icon_color=9ca3af&text_color=d1d5db&bg_color=0d1117" alt="GitHub Stats" />
+
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Gustavo-Garcez&layout=compact&hide_border=true&title_color=e5e7eb&text_color=d1d5db&bg_color=0d1117" alt="Linguagens" />
+
+</div>
+
+<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:9ca3af,100:1f2937&height=40&section=footer" width="100%" alt="Footer" />
+</div>
