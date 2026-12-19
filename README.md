@@ -7,7 +7,7 @@ Crio sites e sistemas com foco em quatro áreas:
 - **JavaScript (backend):** APIs e servidores com Node.js
 - **Cyber Security:** segurança de aplicações e testes de vulnerabilidades
 
-<img src="https://skillicons.dev/icons?i=html,css,js,nodejs,react,python,linux,kali,git&theme=light" alt="Skills" />
+<img src="https://skillicons.dev/icons?i=html,css,js,nodejs,python,linux,git&theme=light" alt="Skills" />
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0e7490?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/SEU-USUARIO)
 [![Email](https://img.shields.io/badge/Email-06b6d4?style=flat-square&logo=gmail&logoColor=white)](mailto:seuemail@exemplo.com)
